@@ -1,0 +1,72 @@
+/* Layout.css - Update this with proper spacing */
+.layout-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.layout-content {
+    display: flex;
+    flex: 1;
+    margin-top: 64px;
+    /* Header height - pushes content below fixed header */
+}
+
+/* Sidebar stays fixed on left */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 1000;
+}
+
+/* Main content - this shifts right */
+.main-content {
+    flex: 1;
+    min-height: calc(100vh - 64px);
+    /* Full height minus header */
+    transition: margin-left 0.3s ease;
+    background-color: #f8fafc;
+    overflow-y: auto;
+}
+
+/* When sidebar is expanded */
+.main-content.expanded {
+    margin-left: 280px;
+    /* Must match sidebar.expanded width */
+}
+
+/* When sidebar is collapsed */
+.main-content.collapsed {
+    margin-left: 70px;
+    /* Must match sidebar.collapsed width */
+}
+
+/* Content wrapper - ADD EXTRA TOP PADDING HERE */
+.content-wrapper {
+    padding: 80px 1.5rem 1.5rem 1.5rem;
+    /* 80px top padding for header */
+    min-height: 100%;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+/* Dark/Light theme support */
+.dark .main-content {
+    background-color: #0f172a;
+}
+
+.light .main-content {
+    background-color: #f8fafc;
+}
+
+/* For SimpleLayout - ADD TOP PADDING HERE TOO */
+.p-6 {
+    padding: 80px 1.5rem 1.5rem 1.5rem;
+    /* Same top padding */
+}

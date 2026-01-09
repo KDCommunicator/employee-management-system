@@ -1,0 +1,110 @@
+2026-01-09 00:23:01 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Set SecurityContextHolder to empty SecurityContext
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        user0_."id" as id1_10_,
+        user0_."account_locked" as account_2_10_,
+        user0_."created_at" as created_3_10_,
+        user0_."department" as departme4_10_,
+        user0_."email" as email5_10_,
+        user0_."employee_id" as employee6_10_,
+        user0_."failed_login_attempts" as failed_l7_10_,
+        user0_."first_name" as first_na8_10_,
+        user0_."is_active" as is_activ9_10_,
+        user0_."last_login" as last_lo10_10_,
+        user0_."last_name" as last_na11_10_,
+        user0_."password" as passwor12_10_,
+        user0_."password_changed_at" as passwor13_10_,
+        user0_."role" as role14_10_,
+        user0_."updated_at" as updated15_10_ 
+    from
+        "users" user0_ 
+    where
+        user0_."email"=?
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [KDCommunicator@gmail.com]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        user0_."id" as id1_10_,
+        user0_."account_locked" as account_2_10_,
+        user0_."created_at" as created_3_10_,
+        user0_."department" as departme4_10_,
+        user0_."email" as email5_10_,
+        user0_."employee_id" as employee6_10_,
+        user0_."failed_login_attempts" as failed_l7_10_,
+        user0_."first_name" as first_na8_10_,
+        user0_."is_active" as is_activ9_10_,
+        user0_."last_login" as last_lo10_10_,
+        user0_."last_name" as last_na11_10_,
+        user0_."password" as passwor12_10_,
+        user0_."password_changed_at" as passwor13_10_,
+        user0_."role" as role14_10_,
+        user0_."updated_at" as updated15_10_ 
+    from
+        "users" user0_ 
+    where
+        user0_."email"=?
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [KDCommunicator@gmail.com]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        user0_."id" as id1_10_0_,
+        user0_."account_locked" as account_2_10_0_,
+        user0_."created_at" as created_3_10_0_,
+        user0_."department" as departme4_10_0_,
+        user0_."email" as email5_10_0_,
+        user0_."employee_id" as employee6_10_0_,
+        user0_."failed_login_attempts" as failed_l7_10_0_,
+        user0_."first_name" as first_na8_10_0_,
+        user0_."is_active" as is_activ9_10_0_,
+        user0_."last_login" as last_lo10_10_0_,
+        user0_."last_name" as last_na11_10_0_,
+        user0_."password" as passwor12_10_0_,
+        user0_."password_changed_at" as passwor13_10_0_,
+        user0_."role" as role14_10_0_,
+        user0_."updated_at" as updated15_10_0_ 
+    from
+        "users" user0_ 
+    where
+        user0_."id"=?
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [1] as [BIGINT] - [1]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    update
+        "users" 
+    set
+        "account_locked"=?,
+        "created_at"=?,
+        "department"=?,
+        "email"=?,
+        "employee_id"=?,
+        "failed_login_attempts"=?,
+        "first_name"=?,
+        "is_active"=?,
+        "last_login"=?,
+        "last_name"=?,
+        "password"=?,
+        "password_changed_at"=?,
+        "role"=?,
+        "updated_at"=? 
+    where
+        "id"=?
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [2] as [TIMESTAMP] - [2026-01-08T22:29:20.170]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [3] as [VARCHAR] - [Engineering]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [4] as [VARCHAR] - [KDCommunicator@gmail.com]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [5] as [VARCHAR] - [EMP1020]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [6] as [INTEGER] - [0]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [7] as [VARCHAR] - [Kidus]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [8] as [BOOLEAN] - [true]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [9] as [TIMESTAMP] - [2026-01-09T00:23:02.664497700]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [10] as [VARCHAR] - [Assefa]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [11] as [VARCHAR] - [$2a$10$RkMkmsZoVXLSsI6I404Vy.wd4lSwJWLDVB4IMKNmjzAaRdyBVZQmG]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [12] as [TIMESTAMP] - [null]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [13] as [VARCHAR] - [EMPLOYEE]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [14] as [TIMESTAMP] - [2026-01-09T00:23:02.825726]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] TRACE o.h.type.descriptor.sql.BasicBinder - binding parameter [15] as [BIGINT] - [1]
+2026-01-09 00:23:02 [http-nio-8080-exec-8] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Cleared SecurityContextHolder to complete request
+2026-01-09 00:31:34 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-09 00:31:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-01-09 00:31:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
